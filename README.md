@@ -21,11 +21,6 @@
     <a href="https://instagram.com/rhpiyas" target="_blank"><img src="https://img.shields.io/badge/Instagram-rhpiyas-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   </p>
 
-  <!-- Profile Views Counter -->
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=rhpiyas&label=Profile%20Views&color=0284c7&style=flat-square" alt="Profile Views" />
-  </p>
-
 </div>
 
 ---
@@ -85,28 +80,9 @@
 
   <img src="https://streak-stats.demolab.com?user=rhpiyas&theme=tokyonight" alt="GitHub Streak" />
 
-  <br/><br/>
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rhpiyas&theme=tokyo-night" alt="Activity Graph" width="98%" />
-
 </div>
 
 ---
-
-
-
-### 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rhpiyas/rhpiyas/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rhpiyas/rhpiyas/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/rhpiyas/rhpiyas/output/github-contribution-grid-snake.svg" width="100%">
-  </picture>
-</div>
-
----
-
 
 ### 🧩 Competitive Programming Profiles
 
