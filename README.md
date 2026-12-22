@@ -9,18 +9,6 @@
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Software+Engineering+Student;Competitive+Programmer;Full-Stack+Web+Developer;AI+%26+Machine+Learning+Explorer;Passionate+Problem+Solver" alt="Typing SVG Animation" />
   </a>
 
-  <br/><br/>
-
-  <!-- Quick Access Badges -->
-  <p>
-    <a href="https://rhpiyas.work" target="_blank"><img src="https://img.shields.io/badge/Portfolio-rhpiyas.work-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://linkedin.com/in/rhpiyas" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-rhpiyas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://github.com/rhpiyas" target="_blank"><img src="https://img.shields.io/badge/GitHub-rhpiyas-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://codeforces.com/profile/rh_piyas" target="_blank"><img src="https://img.shields.io/badge/Codeforces-rh__piyas-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-    <a href="mailto:rakibhasanpiyas97@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://instagram.com/rhpiyas" target="_blank"><img src="https://img.shields.io/badge/Instagram-rhpiyas-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  </p>
-
 </div>
 
 ---
@@ -68,44 +56,6 @@
 
 ---
 
-### 📊 GitHub Analytics
-
-<div align="center">
-
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rhpiyas&show_icons=true&theme=tokyonight&locale=en" alt="rhpiyas's GitHub stats" />
-  &nbsp;
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rhpiyas&layout=compact&theme=tokyonight" alt="Top Languages" />
-
-  <br/><br/>
-
-  <img src="https://streak-stats.demolab.com?user=rhpiyas&theme=tokyonight" alt="GitHub Streak" />
-
-</div>
-
----
-
-### 🧩 Competitive Programming Profiles
-
-<p align="center">
-  <a href="https://codeforces.com/profile/rh_piyas" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-rh__piyas-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
-  </a>
-  &nbsp;
-  <a href="https://toph.co" target="_blank">
-    <img src="https://img.shields.io/badge/Toph-Problem_Solving-00A859?style=for-the-badge&logo=target&logoColor=white" alt="Toph" />
-  </a>
-  &nbsp;
-  <a href="https://beecrowd.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/Beecrowd-CP_Solutions-F37021?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Beecrowd" />
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-Coming_Soon-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
-  </a>
-</p>
-
----
-
 ### 🌐 Connect With Me
 
 <p align="center">
@@ -123,6 +73,10 @@
   &nbsp;
   <a href="https://github.com/rhpiyas" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-rhpiyas-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://codeforces.com/profile/rh_piyas" target="_blank">
+    <img src="https://img.shields.io/badge/Codeforces-rh__piyas-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
   </a>
   &nbsp;
   <a href="https://instagram.com/rhpiyas" target="_blank">
