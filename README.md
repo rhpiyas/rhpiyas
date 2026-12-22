@@ -1,91 +1,26 @@
-<div align="center">
+# Rakib Hasan Piyas
 
-  <!-- Main Heading & Title -->
-  <h1>Hello, this is Rakib Hasan Piyas</h1>
-  <p><strong>Software Engineering Undergraduate • Competitive Programmer • Full-Stack & AI Enthusiast</strong></p>
+I am a Software Engineering undergraduate at Daffodil International University, Bangladesh. My interests include full-stack development, computer vision, and software architecture.
 
-  <!-- Dynamic Typing Animation -->
-  <a href="https://github.com/rhpiyas">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Software+Engineering+Student;Competitive+Programmer;Full-Stack+Web+Developer;AI+%26+Machine+Learning+Explorer;Passionate+Problem+Solver" alt="Typing SVG Animation" />
-  </a>
+I enjoy building practical applications, developing interactive games, and solving algorithmic problems through competitive programming.
 
-</div>
+## Selected Projects
 
----
+| Project | Description |
+|---|---|
+| [Chobi-Craft](https://github.com/rhpiyas/chobi-craft) | A gesture-controlled puzzle game using real-time hand tracking. |
+| [FaceEntryPro](https://github.com/rhpiyas/face-entry-pro) | A proposed biometric attendance system using facial recognition. |
+| [Download Manager](https://github.com/rhpiyas/download-manager) | A desktop application for downloading files and monitoring progress. |
+| [Count Me](https://github.com/rhpiyas/Count-Me) | A lightweight web-based counter application. |
+| [Competitive Programming](https://github.com/rhpiyas/competitive-programming) | A collection of accepted algorithmic problem solutions. |
 
-### 👨‍💻 About Me
+## Technical Skills
 
-- 🎓 **Academics:** Pursuing **B.Sc. in Software Engineering** at **Daffodil International University (DIU)**.
-- 💡 **Core Interests:** Full-Stack Web Development, Machine Learning, and Intelligent Software Systems.
-- ⚡ **Problem Solving:** Passionate competitive programmer actively practicing on **Codeforces**, **Toph**, and **Beecrowd**.
-- 🌱 **Continuous Learning:** Deepening expertise in JavaScript, Python, Backend Architecture & AI Engineering.
-- 🎯 **Career Mission:** Building scalable, user-centric software solutions and contributing to impactful open-source projects.
-- 🌐 **Personal Website:** Explore my projects, portfolio, and research at [rhpiyas.work](https://rhpiyas.work).
-- 📬 **Get In Touch:** Feel free to connect via [LinkedIn](https://linkedin.com/in/rhpiyas) or drop a line via [Email](mailto:rakibhasanpiyas97@gmail.com).
+- **Languages** — C, C++, Java, Python, JavaScript
+- **Development** — HTML, CSS, React, Node.js, Electron
+- **Database** — MySQL
+- **Tools** — Git, GitHub, Linux, VS Code
 
----
+## Connect with Me
 
-### 🛠️ Tech Stack & Skills
-
-<div align="center">
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=c,cpp,python,java,js" alt="Languages" /></a> |
-| **Frontend & Desktop** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,react,electron" alt="Frontend & Desktop" /></a> |
-| **Backend & Databases** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,mysql" alt="Backend & Databases" /></a> |
-| **Tools & Platforms** | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Tools & Platforms" /></a> |
-
-</div>
-
----
-
-### 🚀 Featured Projects
-
-<div align="center">
-
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :---: |
-| **🤖 FaceEntryPro** | AI-powered Smart Attendance System using Face Recognition | `Python` `OpenCV` `AI/ML` | [View Project ↗](https://github.com/rhpiyas/FaceEntryPro) |
-| **📥 Download Manager** | Desktop-based multi-threaded download manager with pause/resume | `Electron.js` `Node.js` `JavaScript` | [View Project ↗](https://github.com/rhpiyas/Download-Manager) |
-| **🚗 Smart Parking System** | Automated parking management and space allocation system | `Software Engineering` `MySQL` | [View Project ↗](https://github.com/rhpiyas/Smart-Parking-System) |
-| **🔢 Count Me** | Modern, responsive web application for real-time counting and tallying | `HTML5` `CSS3` `JavaScript` | [View Project ↗](https://github.com/rhpiyas/Count-Me) |
-| **💡 CP Solutions** | Curated problem-solving repository for Codeforces, Beecrowd, and Toph | `C++` `DSA` `Algorithms` | [View Project ↗](https://github.com/rhpiyas/Competitive-Programming) |
-
-</div>
-
----
-
-### 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://rhpiyas.work" target="_blank">
-    <img src="https://img.shields.io/badge/Website-rhpiyas.work-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/rhpiyas" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-rhpiyas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:rakibhasanpiyas97@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/rhpiyas" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-rhpiyas-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://codeforces.com/profile/rh_piyas" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-rh__piyas-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/rhpiyas" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-rhpiyas-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
-
----
-
-<div align="center">
-  <p>⭐️ <em>Thanks for visiting! Feel free to check out my repositories and reach out for collaborations.</em> ⭐️</p>
-</div>
+[Portfolio](https://rhpiyas.work) · [LinkedIn](https://linkedin.com/in/rhpiyas) · [Email](mailto:rakibhasanpiyas97@gmail.com) · [GitHub](https://github.com/rhpiyas) · [Codeforces](https://codeforces.com/profile/rh_piyas) · [Instagram](https://instagram.com/rhpiyas)
